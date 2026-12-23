@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "7th February 2027 - Hedge Laying"
-featuredimage: "hedge-planting1.jpg"
+featuredimage: "2026-04-05-hedge-planting-2.jpg"
 includesnippet: "beech"
 section: events
 tags: 

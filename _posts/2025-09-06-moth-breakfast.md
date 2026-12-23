@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "6th September 2025 - Moth Breakfast"
-featuredimage: "moth-breakfast.jpg"
+featuredimage: "2025-09-06-moth-breakfast-1.jpg"
 section: events
 ---
 

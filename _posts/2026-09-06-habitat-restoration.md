@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "6th September 2026 - Habitat Restoration"
-featuredimage: "moss-walk13.jpg"
+featuredimage: "2026-03-01-moss-breakfast-13.jpg"
 section: events
 ---
 
@@ -21,10 +21,10 @@ Meet at [Eaves Playground](https://www.google.com/maps/dir/?api=1&destination=53
 
 We cleared a number of different invasive plants to help the native forest thrive! 🌱
 
-{% include content/image.html image="6.9.2026-habitat-restoration-1.jpg" alt="Working in a steep section of the clough" caption="Working in a steep section of the clough" %}
+{% include content/image.html image="2026-09-06-habitat-restoration-1.jpg" alt="Working in a steep section of the clough" caption="Working in a steep section of the clough" %}
 
-{% include content/image.html image="6.9.2026-habitat-restoration-2.jpg" alt="Volunteers cutting through some of the invasive species" caption="Volunteers cutting through some of the invasive species" %}
+{% include content/image.html image="2026-09-06-habitat-restoration-2.jpg" alt="Volunteers cutting through some of the invasive species" caption="Volunteers cutting through some of the invasive species" %}
 
-{% include content/image.html image="6.9.2026-habitat-restoration-3.jpg" alt="Rhododendron patch - before" caption="Rhododendron patch - before" %}
+{% include content/image.html image="2026-09-06-habitat-restoration-3.jpg" alt="Rhododendron patch - before" caption="Rhododendron patch - before" %}
 
-{% include content/image.html image="6.9.2026-habitat-restoration-4.jpg" alt="Rhododendron patch - after" caption="Rhododendron patch - after" %}
+{% include content/image.html image="2026-09-06-habitat-restoration-4.jpg" alt="Rhododendron patch - after" caption="Rhododendron patch - after" %}

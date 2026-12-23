@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "4th April 2026 - Hedge Planting"
-featuredimage: "hedge-planting-before.jpg"
+featuredimage: "2026-04-05-hedge-planting-1.jpg"
 section: events
 ---
 
@@ -17,12 +17,12 @@ Come get involved, learn new skills, and make a real difference in your local en
 
 The weather was mixed, with sunshine and hailstones, but the team of ten volunteers made short work of the balckthorn, hawthorn, dog rose and hazel saplings - we were done by 11.30am! The saplings were generaously provided for the group free of charge by [Rooting4Change](https://www.facebook.com/p/Rooting4Change-61581874627496/), a non-profit environmental conservation organisation which runs a community tree nursery and specialises in providing resources to aid natural flood management in the Calder valley.
 
-{% include content/image.html image="hedge-planting1.jpg" alt="The team starting the work day at Eaves playground" caption="The team starting the work day at Eaves playground" %}
+{% include content/image.html image="2026-04-05-hedge-planting-2.jpg" alt="The team starting the work day at Eaves playground" caption="The team starting the work day at Eaves playground" %}
 
-{% include content/image.html image="hedge-planting2.jpg" alt="Close-up showing the blcakthorn closest to the fence and hawthorn in the next row" caption="Close-up showing the blcakthorn closest to the fence and hawthorn in the next row" %}
+{% include content/image.html image="2026-04-05-hedge-planting-3.jpg" alt="Close-up showing the blcakthorn closest to the fence and hawthorn in the next row" caption="Close-up showing the blcakthorn closest to the fence and hawthorn in the next row" %}
 
-{% include content/image.html image="hedge-planting3.jpg" alt="The hedge by the new fence almost finished" caption="The hedge by the new fence almost finished" %}
+{% include content/image.html image="2026-04-05-hedge-planting-4.jpg" alt="The hedge by the new fence almost finished" caption="The hedge by the new fence almost finished" %}
 
-{% include content/image.html image="hedge-planting4.jpg" alt="We went on to plant some hawthorn and maple next to the new sections of fencing by the playground" caption="We went on to plant some hawthorn and maple next to the new sections of fencing by the playground" %}
+{% include content/image.html image="2026-04-05-hedge-planting-5.jpg" alt="We went on to plant some hawthorn and maple next to the new sections of fencing by the playground" caption="We went on to plant some hawthorn and maple next to the new sections of fencing by the playground" %}
 
-{% include content/image.html image="hedge-planting5.jpg" alt="Planting some hawthorn at the back of the playground next to the new fence" caption="Planting some hawthorn at the back of the playground next to the new fence" %}
+{% include content/image.html image="2026-04-05-hedge-planting-6.jpg" alt="Planting some hawthorn at the back of the playground next to the new fence" caption="Planting some hawthorn at the back of the playground next to the new fence" %}

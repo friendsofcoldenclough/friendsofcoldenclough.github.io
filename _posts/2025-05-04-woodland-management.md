@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "4th May 2025 - Woodland Management"
-featuredimage: "beech_cropping-may2025-path2.jpg"
+featuredimage: "2025-05-04-woodland-management-2.jpg"
 includesnippet: "beech"
 section: events
 ---
