@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "1st November 2026 - Planting for the Future"
-featuredimage: "oak-sapling.jpg"
+featuredimage: "2026-11-01-oak-saplings-1.jpg"
 section: events
 ---
 
@@ -16,5 +16,6 @@ How you can help:
 - Bring along: A trowel and any spare small plant pots if you have them.🪴
 - Take some home: If everyone takes just 5 to 10 potted seedlings home to water and look after for a year or two, we’ll have a strong, locally grown batch of native oaks ready to plant back into the Clough!🌱
 
-Many hands (and green thumbs) make light work—come along, bring a friend, and help us grow our local canopy! 
+Many hands (and green thumbs) make light work - come along, bring a friend, and help us grow our local canopy! 
 
+{% include content/image.html image="2026-11-01-oak-saplings-2.jpg" alt="Members of the team potting up oak saplings" caption="Members of the team potting up oak saplings" %}
