@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Run daily build to ensure events listings are kept up to date 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           path: main
       - name: Update and commit
